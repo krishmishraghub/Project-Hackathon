@@ -1,0 +1,265 @@
+.results-display {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.results-header h2 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.wellness-score-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 100%);
+  border-radius: 15px;
+  border: 2px solid #e0e8ff;
+}
+
+.wellness-icon {
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #667eea;
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.2);
+}
+
+.wellness-content {
+  flex: 1;
+}
+
+.wellness-label {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.wellness-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.wellness-status {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.sentiment-card,
+.emotions-card,
+.stress-card,
+.suggestions-card {
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 15px;
+  border: 1px solid #e5e7eb;
+}
+
+.sentiment-card h3,
+.emotions-card h3,
+.stress-card h3,
+.suggestions-card h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.sentiment-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sentiment-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 60px;
+  gap: 10px;
+  align-items: center;
+}
+
+.sentiment-item span:first-child {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.bar-container {
+  height: 20px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.bar.positive {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.bar.negative {
+  background: linear-gradient(90deg, #ef4444, #f87171);
+}
+
+.bar.neutral {
+  background: linear-gradient(90deg, #6b7280, #9ca3af);
+}
+
+.value {
+  text-align: right;
+  color: #666;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.emotions-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emotion-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 50px;
+  gap: 10px;
+  align-items: center;
+}
+
+.emotion-label {
+  color: #666;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+
+.emotion-bar-container {
+  height: 16px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.emotion-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 8px;
+  transition: width 0.3s;
+}
+
+.emotion-value {
+  text-align: right;
+  color: #666;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.stress-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.stress-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.stress-tag {
+  padding: 6px 12px;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.suggestions-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f59e0b;
+  margin-bottom: 15px;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.suggestion-item {
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  border-left: 4px solid #f59e0b;
+}
+
+.suggestion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.suggestion-title {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+.priority-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.priority-high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.priority-medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.priority-low {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.suggestion-description {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.suggestion-category {
+  display: inline-block;
+  padding: 4px 8px;
+  background: #f3f4f6;
+  color: #6b7280;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
